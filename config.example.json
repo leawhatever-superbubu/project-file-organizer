@@ -1,0 +1,56 @@
+{
+  "scan": {
+    "max_depth": 6,
+    "max_files": 5000,
+    "max_sample_lines": 30,
+    "max_excerpt_chars": 1200,
+    "max_sampled_text_files_per_directory": 5,
+    "ignore_directories": [
+      ".git",
+      "node_modules",
+      "dist",
+      "build",
+      ".next",
+      ".nuxt",
+      "coverage",
+      "__pycache__",
+      ".pytest_cache",
+      ".idea",
+      ".vscode",
+      ".DS_Store",
+      "target",
+      "bin",
+      "obj"
+    ],
+    "ignore_file_suffixes": [
+      ".pyc",
+      ".pyo",
+      ".map",
+      ".lock",
+      ".tmp",
+      ".swp"
+    ]
+  },
+  "classification": {
+    "prefer_project_grouping": true,
+    "prefer_root_purposes": true,
+    "small_project_flatten_threshold": 5,
+    "allow_cross_root_moves_within_declared_roots": true,
+    "send_directory_summaries_instead_of_full_source": true,
+    "mark_low_confidence_as_uncertain": true,
+    "treat_archives_as_review_queue": true
+  },
+  "model": {
+    "api_base_env": "PROJECT_FILE_ORGANIZER_API_BASE",
+    "api_key_env": "PROJECT_FILE_ORGANIZER_API_KEY",
+    "text_model_env": "PROJECT_FILE_ORGANIZER_TEXT_MODEL",
+    "vision_model_env": "PROJECT_FILE_ORGANIZER_VISION_MODEL",
+    "temperature_env": "PROJECT_FILE_ORGANIZER_TEXT_TEMPERATURE"
+  },
+  "execution": {
+    "dry_run_first": true,
+    "backup_before_move": true,
+    "backup_dir_name": ".project-file-organizer-backup",
+    "soft_delete_subdir": "deleted"
+  }
+}
